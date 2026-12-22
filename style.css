@@ -1,0 +1,82 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    background-color: #f3f0e9;
+    font-family: Arial, sans-serif;
+    color: #343c32;
+    min-height: 100vh;
+}
+header {
+    padding: 30px 8%;
+}
+header h2 {
+    font-size: 24px;
+}
+header p {
+    margin-top: 8px;
+    color: #777;
+    font-size: 14px;
+}
+main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 70vh;
+    padding: 20px;
+}
+.quote-box {
+    background-color: #fffefa;
+    width: 100%;
+    max-width: 600px;
+    padding: 55px 40px;
+    text-align: center;
+    border-radius: 12px;
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.05);
+}
+.small-text {
+    color: #87927d;
+    letter-spacing: 3px;
+    font-size: 11px;
+    margin-bottom: 30px;
+}
+.quote-box h1 {
+    font-size: 30px;
+    line-height: 1.5;
+    font-weight: 500;
+}
+#author {
+    margin-top: 25px;
+    color: #888;
+    font-size: 14px;
+}
+button {
+    margin-top: 35px;
+    padding: 14px 25px;
+    background-color: #65745e;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+}
+button:hover {
+    background-color: #465640;
+}
+footer {
+    text-align: center;
+    color: #888;
+    font-size: 13px;
+    padding: 20px;
+}
+@media (max-width: 600px) {
+    .quote-box {
+        padding: 40px 25px;
+    }
+
+    .quote-box h1 {
+        font-size: 23px;
+    }
+}
